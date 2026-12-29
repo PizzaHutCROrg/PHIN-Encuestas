@@ -106,6 +106,7 @@ namespace Surveys.Repos
                         obj.nombreLocal = registros["nombreLocal"].ToString().Trim();
                         obj.subtitulo = registros["subtitulo"].ToString().Trim();
                         obj.mensaCierre = registros["mensaCierre"].ToString().Trim();
+                        obj.Link = registros["Link"].ToString().Trim();
                     }
                 }
                 catch (Exception ex)

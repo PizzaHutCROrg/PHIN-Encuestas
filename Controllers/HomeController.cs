@@ -371,6 +371,8 @@ namespace Surveys.Controllers
             Encuesta enc = new Encuesta();
             enc = repoEnc.GetEncuesta(true, idEncuesta, codRest);
             TempData["msj"] = enc.mensaCierre;
+            TempData["LinkEnca"] = enc.Link;
+
             // Aquí puedes guardar las respuestas en la base de datos o realizar otras operaciones
             //return RedirectToAction("Completada", new { Url= txtUrl });         
             return RedirectToAction("Completada");
@@ -379,7 +381,7 @@ namespace Surveys.Controllers
         {
             //ViewBag.Message = TempData["msj"]; //"Gracias por completar la encuesta";
             // Recupera los parámetros de TempData
-            string Url = TempData["Url"] as string;
+            string Url = TempData["Url"] as string;            
             //int param2 = TempData.ContainsKey("Param2") ? (int)TempData["Param2"] : 0;
 
             if (Url == "")//sino trae fondo se le asigna el default
@@ -391,9 +393,11 @@ namespace Surveys.Controllers
                 ViewBag.BackgroundImageUrl = Url;//asignar el fondo q tiene en a bd
             }
             var mensaje = TempData["msj"] as string;//para separar el mensaje de cierre
-            var temp = mensaje.Split('.');
+            //mensaje = "¡Gracias por inscribirse!|Como parte del proceso es necesario que complete la siguiente prueba, no tardará más de 10 minutos. Por favor haz clic en el siguiente link para iniciar.|Contactaremos con usted por medio de WhatsApp en cuanto avance en el proceso de selección.|Envíe su cv a reclutamiento@pizzahutcr.com";
+            var temp = mensaje.Split('|');//salto de línea
             ViewBag.Message = temp;
-
+            var LinkEnca = TempData["LinkEnca"] as string;//agregar un url al mensaje de cierre
+            ViewBag.LinkEnca = LinkEnca; 
 
             //List<string> myList = new List<string> { "element1", "element2",
             //                             "element3", "element4",

@@ -30,6 +30,7 @@ namespace Surveys.Models
         public string subtitulo { get; set; }
         public string mensaCierre { get; set; }
         public string parametro { get; set; }= string.Empty;
+        public string Link { get; set; } = string.Empty;
 
         public Encuesta()
         {

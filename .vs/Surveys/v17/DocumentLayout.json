@@ -1,7 +1,44 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|c:\\users\\yesseniamurillo\\source\\repos\\pizzahutcr\\phin-encuestas\\controllers\\qrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:controllers\\qrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\views\\qr\\genqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:views\\qr\\genqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\models\\qr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:models\\qr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\repos\\repoencuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:repos\\repoencuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\views\\home\\completada.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:views\\home\\completada.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\models\\encuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1013F12-8A7C-41A8-85DF-6ED6590EEDD1}|Surveys.csproj|solutionrelative:models\\encuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -9,11 +46,137 @@
       "DocumentGroups": [
         {
           "DockedHeight": 319,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QRController.cs",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Controllers\\QRController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QRController.cs",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Controllers\\QRController.cs",
+              "RelativeToolTip": "Controllers\\QRController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T15:55:26.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenQR.cshtml",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\QR\\GenQR.cshtml",
+              "RelativeDocumentMoniker": "Views\\QR\\GenQR.cshtml",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\QR\\GenQR.cshtml",
+              "RelativeToolTip": "Views\\QR\\GenQR.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-11T15:55:17.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QR.cs",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Models\\QR.cs",
+              "RelativeDocumentMoniker": "Models\\QR.cs",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Models\\QR.cs",
+              "RelativeToolTip": "Models\\QR.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T15:54:53.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2024-09-06T22:52:04.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RepoEncuesta.cs",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Repos\\RepoEncuesta.cs",
+              "RelativeDocumentMoniker": "Repos\\RepoEncuesta.cs",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Repos\\RepoEncuesta.cs",
+              "RelativeToolTip": "Repos\\RepoEncuesta.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wGQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-06T22:49:14.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Encuesta.cs",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Models\\Encuesta.cs",
+              "RelativeDocumentMoniker": "Models\\Encuesta.cs",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Models\\Encuesta.cs",
+              "RelativeToolTip": "Models\\Encuesta.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAmwCAAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-06T22:48:08.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAlwDABAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T17:26:48.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-09T17:24:10.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Completada.cshtml",
+              "DocumentMoniker": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\Home\\Completada.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Completada.cshtml",
+              "ToolTip": "C:\\Users\\yesseniamurillo\\source\\repos\\pizzahutcr\\PHIN-Encuestas\\Views\\Home\\Completada.cshtml",
+              "RelativeToolTip": "Views\\Home\\Completada.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-09T17:23:20.92Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 81,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
             }
           ]
         }
